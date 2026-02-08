@@ -1,0 +1,149 @@
+﻿* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+}
+
+img {
+    max-width: 85px;
+    height: auto;
+    float: right;
+}
+
+div {
+    float: left;
+    padding: 15pt;
+}
+
+.esquerdo {
+
+}
+
+.rfv {
+    font-size: 10pt;
+    color: #ff0000;
+}
+
+#imagem {
+    border: 2px solid rgb(226, 79, 79);
+}
+
+#itens {
+    background-color: rgb(240, 240, 240);
+}
+
+#header {
+    background-color: rgb(255, 255, 0);
+    text-align: center;
+}
+
+#nav {
+    background-color: rgb(128, 128, 128);
+    color: rgb(255, 255, 255);
+}
+
+#nav a {
+    float: left;
+    display: block;
+    color: rgb(255, 255, 255);
+    padding: 0px 8px;
+    text-align: center;
+    text-decoration: none;
+}
+
+#nav select {
+    float: left;
+    display: block;
+    color: rgb(255, 255, 255);
+    background-color: rgb(128, 128, 128);
+    padding: 0px 8px;
+    text-align: center;
+    text-decoration: none;
+}
+
+#footer {
+    background-color: rgb(226, 79, 79);
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+h1 {font-size: 42pt;}
+h2 {font-size: 18pt;}
+
+@media only screen and (max-width: 600px){
+    .e1 {width: 8.33%}
+    .e2 {width: 16.66%}
+    .e3 {width: 25%}
+    .e4 {width: 33.33%}
+    .e5 {width: 41.66%}
+    .e6 {width: 50%}
+    .e7 {width: 58.33%}
+    .e8 {width: 66.66%}
+    .e9 {width: 75%}
+    .e10 {width: 83.33%}
+    .e11 {width: 91.66%}
+    .e12 {width: 100%;}
+}
+
+@media only screen and (min-width: 600px){
+    .d1 {width: 8.33%}
+    .d2 {width: 16.66%}
+    .d3 {width: 25%}
+    .d4 {width: 33.33%}
+    .d5 {width: 41.66%}
+    .d6 {width: 50%}
+    .d7 {width: 58.33%}
+    .d8 {width: 66.66%}
+    .d9 {width: 75%}
+    .d10 {width: 83.33%}
+    .d11 {width: 91.66%}
+    .d12 {width: 100%;}
+}
+
+@media only screen and (min-width: 768px) {
+    .c1 {width: 8.33%}
+    .c2 {width: 16.66%}
+    .c3 {width: 25%}
+    .c4 {width: 33.33%}
+    .c5 {width: 41.66%}
+    .c6 {width: 50%}
+    .c7 {width: 58.33%}
+    .c8 {width: 66.66%}
+    .c9 {width: 75%}
+    .c10 {width: 83.33%}
+    .c11 {width: 91.66%}
+    .c12 {width: 100%;}
+}
+
+@media only screen and (min-width: 992px) {
+    .b1 {width: 8.33%}
+    .b2 {width: 16.66%}
+    .b3 {width: 25%}
+    .b4 {width: 33.33%}
+    .b5 {width: 41.66%}
+    .b6 {width: 50%}
+    .b7 {width: 58.33%}
+    .b8 {width: 66.66%}
+    .b9 {width: 75%}
+    .b10 {width: 83.33%}
+    .b11 {width: 91.66%}
+    .b12 {width: 100%;}
+}
+
+@media only screen and (min-width: 1500px) {
+    .a1 {width: 8.33%}
+    .a2 {width: 16.66%}
+    .a3 {width: 25%}
+    .a4 {width: 33.33%}
+    .a5 {width: 41.66%}
+    .a6 {width: 50%}
+    .a7 {width: 58.33%}
+    .a8 {width: 66.66%}
+    .a9 {width: 75%}
+    .a10 {width: 83.33%}
+    .a11 {width: 91.66%}
+    .a12 {width: 100%;}
+}
